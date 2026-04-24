@@ -20,13 +20,13 @@ import {
 
 // Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBwI6NelOfkCB5wdnopm4SVOsesmrhiZWM",
-  authDomain: "englishstudy77-6942e.firebaseapp.com",
-  projectId: "englishstudy77-6942e",
-  storageBucket: "englishstudy77-6942e.firebasestorage.app",
-  messagingSenderId: "85485538463",
-  appId: "1:85485538463:web:c1a7bc275c3c15254fa6aa",
-  measurementId: "G-M6639YHHTB"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
