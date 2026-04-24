@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Vocabulary Builder</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">VocabBuilder</div>
+      <div class="nav-actions">
+        <span id="userEmail" class="user-email hidden"></span>
+        <button id="authButton" class="btn primary">Sign In with Google</button>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section id="heroSection" class="hero">
+        <h1>Master Your English Vocabulary</h1>
+        <p>Save words, definitions, and examples in your personal dictionary. Sign in to start learning!</p>
+      </section>
+
+      <section id="dashboard" class="dashboard hidden">
+        <div class="add-word-card">
+          <h2>Add a New Word</h2>
+          <form id="wordForm">
+            <input type="hidden" id="editWordId" />
+            <div class="form-group">
+              <label for="wordInput">Word</label>
+              <input type="text" id="wordInput" required placeholder="e.g. Serendipity" />
+            </div>
+            <div class="form-group">
+              <label for="meaningInput">Meaning</label>
+              <input type="text" id="meaningInput" required placeholder="e.g. Finding something good without looking for it" />
+            </div>
+            <div class="form-group">
+              <label for="exampleInput">Example Sentence</label>
+              <textarea id="exampleInput" placeholder="e.g. They found each other by pure serendipity."></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn primary" id="submitBtn">Save Word</button>
+              <button type="button" class="btn secondary hidden" id="cancelBtn">Cancel Edit</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="vocab-list">
+          <h2>My Vocabulary</h2>
+          <div id="vocabGrid" class="vocab-grid">
+            <!-- Words will be injected here -->
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
